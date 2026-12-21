@@ -5,3 +5,6 @@ def test_valid_1():
 
 def test_valid_2():
     assert add(5, 5) == 10
+
+def test_invalid():
+    assert add(10, 20) == 25
